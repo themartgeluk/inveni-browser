@@ -18,7 +18,7 @@ foreach ($drive in $drives) {
   Write-Host ("{0}  File system: {1}  Free: {2} GB / {3} GB" -f $drive.DeviceID, $drive.FileSystem, $freeGb, $sizeGb)
 }
 Write-Host "`n=== Visual Studio detection ===" -ForegroundColor Cyan
-$vswhere = Join-Path $env:ProgramFiles "Microsoft Visual Studio\Installer\vswhere.exe"
+$vswhere = Join-Path ${env:ProgramFiles(x86)} "Microsoft Visual Studio\Installer\vswhere.exe"
 if (Test-Path $vswhere) {
   & $vswhere -latest -products "*" -property installationVersion
   & $vswhere -latest -products "*" -property installationPath
