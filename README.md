@@ -4,7 +4,7 @@
 
 Inveni is a Windows-first, Chromium-based desktop browser focused on performance, privacy, and deep user customization.
 
-> Project status: early planning and repository foundation. No browser executable or Chromium integration exists yet.
+> Project status: Phase 0 in progress. Windows build requirements are documented and a read-only host diagnostic is available. No Chromium build has been run yet.
 
 ## Project direction
 
